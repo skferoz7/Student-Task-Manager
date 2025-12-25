@@ -1,3 +1,5 @@
 Flask
 cs50
 Werkzeug
+flask
+gunicorn
